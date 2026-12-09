@@ -49,8 +49,8 @@
 
 ## 📫 How to Contact Me
 
-[![Telegram](https://shields.io)](https://t.me/BR1R0)
-[![VK](https://shields.io)](https://vk.com/nfvultvtyzytnztcnmdctulf)
+[![Telegram](https://shields.io)](https://t.me/S1rE6G)
+[![VK](https://shields.io)](https://vk.com/s0lityd3)
 
 ---
 
