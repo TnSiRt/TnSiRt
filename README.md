@@ -37,8 +37,8 @@
 
 ## 📊 My Statistics
 
-![GitHub Stats](https://vercel.app)
-![Top Languages](https://vercel.app)
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=TnSiRt&show_icons=true&theme=radical)
+![Top Languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=TnSiRt&layout=compact&theme=radical)
 
 ## 🔥 Featured Projects
 
