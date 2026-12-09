@@ -1,69 +1,63 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=HI+WOLRD!)](https://git.io/typing-svg)  
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=SOFTWARE+CREATION+IS+MY+LOVE!)](https://git.io/typing-svg)
+[![Typing SVG](https://demolab.com!)](https://git.io/typing-svg)
 
+## 🛠️ My Technology Stack
 
-## 🛠️ My technology stack
 <table>
     <tr>
-        <th>Language</th>
-        <th>Frameworks</th>
-        <th>|</th>
-        <th>Tools</th>
-        <th>hobbies</th>
+        <th>Languages</th>
+        <th>Frameworks & Libraries</th>
+        <th>Tools & OS</th>
+        <th>Hobbies</th>
     </tr>
     <tr>
         <td>Python</td>
-        <td>Flask, FastApi, Sqlite3,<br>Kivy/Kivymd, Request<br>BS4, Scapy</td>
-        <td>|</td> 
-        <td>Linux</td>
-        <td>Open Source development</td>
+        <td>Flask, FastAPI, SQLite3,<br>Kivy / KivyMD, Requests,<br>BS4, Scapy</td>
+        <td>Arch Linux (Hyprland)</td>
+        <td>Open Source Development</td>
     </tr>
     <tr>
         <td>Dart</td>
         <td>Flutter</td>
-        <td>|</td> 
-        <td>Git</td>
+        <td>Git & GitHub</td>
         <td>Music</td>
     </tr>
     <tr>
-        <td>C / C++ / C#</td>
-        <td>GTK</td>
-        <td>|</td> 
-        <td>Vim</td>
+        <td>C / C++ / C# / Assembly</td>
+        <td>GTK, .NET</td>
+        <td>Neovim (Vim)</td>
         <td>Games</td>
     </tr>
     <tr>
-        <td>HTML / CSS / JS</td>
-        <td> - </td>
-        <td>|</td> 
+        <td>Lua / HTML / CSS / JS</td>
+        <td>—</td>
         <td>Obsidian</td>
-        <td>launguage learning</td>
+        <td>Language Learning</td>
     </tr>
-</table> 
+</table>
 
-## 📊 My statistics
+## 📊 My Statistics
 
-![GithubStats](https://github-readme-stats.vercel.app/api?username=TnSiRt&show_icons=true&theme=radical)  ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TnSiRt&layout=compact&theme=radical)
+![GitHub Stats](https://vercel.app)
+![Top Languages](https://vercel.app)
 
-## 🔥 My projects
+## 🔥 Featured Projects
 
-### 🎵 [YandeMusic](https://github.com/TnSiRt/YandeMusic)
-<s>NOT a smart</s> client for working with Yandex.Music
+- **📄 [Vesper](https://github.com)** — Lightweight Android PDF reader built with Flutter & native PDF rendering.
+- **🐍 [Snaaasake](https://github.com)** — Customizable arcade Snake game on Flutter with `CustomPainter`, AI bot & theme builder.
+- **🌌 [HyprRice](https://github.com)** — Minimalist dark & lavender Arch Linux + Hyprland rice configuration.
+- **🦂 [CentipedeBar](https://github.com)** — Custom lightweight status bar for Linux written in C.
 
-### 📶🔊🔋⏰[MyBar](https://github.com/TnSiRt/MyBar)
-My status bar for Linux written in C + C++
+## 📫 How to Contact Me
 
-### 🚀[MyLauncher](https://github.com/TnSiRt/MyLauncher)
-Linux Application Launcher
-
-## 📫 How to contact me
-
-[![Telegram](https://img.shields.io/badge/Telegram-link-blue)](https://t.me/BR1R0)
-[![Telegram](https://img.shields.io/badge/VK-link-gray)](https://vk.com/nfvultvtyzytnztcnmdctulf)
-
+[![Telegram](https://shields.io)](https://t.me/BR1R0)
+[![VK](https://shields.io)](https://vk.com/nfvultvtyzytnztcnmdctulf)
 
 ---
 
-<img src="https://github.com/TnSiRT/TnSiRt/blob/main/banner.jpg" width="400">
+<p align="center">
+  <img src="banner.jpg" width="400" alt="Profile Banner">
+</p>
 
-⭐ *Thanks for stopping by! Have a nice day!* 😊
+<p align="center">
+  ⭐ <i>Thanks for stopping by! Have a nice day!</i> 😊
+</p>
